@@ -1,0 +1,9 @@
+"Herbstferien","Herbstferien",20241014,20241027,
+"Weihnachtsferien","Weihnachtsferien",20241223,20250112,
+"Osterferien","Osterferien",20250407,20250420,
+"Tag der Deutschen Einheit","Tag der Deutschen Einheit",20241003,20241003,"F"
+"Tag der Arbeit","Tag der Arbeit",20250501,20250501,"F"
+"Christi Himmelfahrt","Christi Himmelfahrt",20250529,20250530,"F"
+"Pfingstmontag","Pfingstmontag",20250609,20250609,"F"
+"Fronleichnam","Fronleichnam",20250619,20250620,"F"
+"Ostermontag","Ostermontag",20250421,20250421,"F"

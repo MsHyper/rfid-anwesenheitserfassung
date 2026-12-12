@@ -1,0 +1,9 @@
+*.mp4
+Anwesenheitserfassungssystem/src/main/frontend/generated/
+Anwesenheitserfassungssystem/out/
+Anwesenheitserfassungssystem/target/
+.idea/
+UntisDaten/
+# Originale mit Namen (nicht hochladen)
+/BLL_Mathis_Singer.pdf
+/Screenshots der Weboberfläche/

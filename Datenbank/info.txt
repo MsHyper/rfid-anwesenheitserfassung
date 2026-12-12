@@ -1,0 +1,7 @@
+Die .SQL Datei enthält die Datenbankstruktur für meine Anwendung. 
+
+Außerdem sind die Unterrichtszeiten für die Stunden 1-10, die mir vorhandenen RFIDs und ein Lehrer mit Administratorberechtigungen bereits eingetragen:
+
+Lehrerdaten:
+Kürzel: MMu
+Passwort: admin
